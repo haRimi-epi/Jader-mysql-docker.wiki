@@ -6,11 +6,14 @@
 ---
 2. read carefully and agree with terms and conditions.
 
+[google translation](https://www-pmda-go-jp.translate.goog/safety/info-services/drugs/adr-info/suspected-adr/0003.html?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp)
+
 ![2](https://user-images.githubusercontent.com/101379629/158185569-3d79069a-a26e-4c4f-b342-1325f6595a6a.png)
 
 ---
 3. read information about JADER and express understanding of it.
 
+[google translation](https://www-pmda-go-jp.translate.goog/safety/info-services/drugs/adr-info/suspected-adr/0004.html?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp)
 ![3](https://user-images.githubusercontent.com/101379629/158186481-18986fbe-01e2-4d19-8905-d175d073f207.png)
 
 ---
