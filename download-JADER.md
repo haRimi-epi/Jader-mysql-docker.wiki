@@ -1,1 +1,19 @@
-[Jader mysql docker wiki]
+# How to download JADER csv files?
+1. access [JADER download page](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html) on PMDA website, and go to download page.
+
+![1](https://user-images.githubusercontent.com/101379629/158185024-f05c8339-74b9-42aa-90c6-eff221aa9074.png)
+
+---
+2. read carefully and agree with terms and conditions.
+
+![2](https://user-images.githubusercontent.com/101379629/158185569-3d79069a-a26e-4c4f-b342-1325f6595a6a.png)
+
+---
+3. read information about JADER and express understanding of it.
+
+![3](https://user-images.githubusercontent.com/101379629/158186481-18986fbe-01e2-4d19-8905-d175d073f207.png)
+
+---
+4. prove you are NOT Robot, and download complete datasets of JADER.
+
+![4](https://user-images.githubusercontent.com/101379629/158187361-54f9eb5b-c336-42be-8381-df20f677082c.png)
