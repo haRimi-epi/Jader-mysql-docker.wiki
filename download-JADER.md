@@ -1,5 +1,14 @@
-# How to download JADER csv files?
-1. access [JADER download page](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html) on PMDA website, and go to download page.
+# What's JADER
+
+JADER (Japanese Adverse Drug Event Report) is a database of spontaneous reporting of adverse drug reactions in Japan. Anyone can download it from the website of Pharmaceuticals and Medical Devices Agency (PMDA), which is a Japanese regulatory agency working together with the Ministry of Health, Labour, and Welfare in Japan.
+
+JADER dataset is composed of four CSV files, regarding DEMO table (patient gender, age, weight, etc.), DRUG table (drug name, causality of drug, etc.), REAC table (adverse drug reaction name, outcome, etc.), and HIST table (medical history). There are NOT including standardized classification codes such as MedDRA code, ICD-10 code, ATC code. Data are described in Japanese, and the character set of those CSV files is Shift JIS.
+
+PMDA updates JADER dataset monthly. 
+
+
+# How to download JADER CSV files?
+1. access [JADER download page](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html) on the PMDA website, and go to the download page.
 
 ![1](https://user-images.githubusercontent.com/101379629/158185024-f05c8339-74b9-42aa-90c6-eff221aa9074.png)
 
