@@ -1,16 +1,16 @@
 # How to count the adverse reaction report regarding the COVID19 vaccine?
 
 ## Setting
-- build Jader-mysql-docke according to [readme](https://github.com/haRimi-epi/Jader-mysql-docker#readme)
+- Build Jader-mysql-docke according to [readme](https://github.com/haRimi-epi/Jader-mysql-docker#readme)
   - Here, I used pmdacasereport202202.zip as Jader datasets.
-- access your Jader-mysql-docke
+- Access your Jader-mysql-docke
   - MySQL username: root
   - MySQL userpass: root
   - If your are using Mac OS, [Sequel Ace](https://sequel-ace.com) is a good GUI tool.
 
 ## Example SQL for counting the adverse reaction report regarding the COVID19 vaccine.
-- the result might be including therapeutic medicines for treating COVID19. 
-- you NEED to be considered the most appropriate retrieval keyword(s) instead of  "%コロナ%" or "%COVID%"
+- The result might be including therapeutic medicines for treating COVID19. 
+- You NEED to consider the most appropriate retrieval keyword(s) for searching reports instead of "%コロナ%" or "%COVID%"
 
 ~~~sql
 SELECT distinct
