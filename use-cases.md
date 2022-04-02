@@ -37,7 +37,7 @@ group by
   c.gen_name
   ,c.bland_name
   ,c.reac
-order by desc num
+order by num desc
 ;
 ~~~
 
